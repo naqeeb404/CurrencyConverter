@@ -1,16 +1,28 @@
-# React + Vite
+# 💱 Currency Converter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React.js application to convert currencies in real-time using the [ExchangeRate API](https://www.exchangerate-api.com/).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Convert from one currency to another
+- Swap currencies with a single click
+- Responsive UI built with TailwindCSS
+- Live exchange rates from **ExchangeRate API**
+- Clean React custom hooks:
+  - `useCurrencyConverter` → fetches exchange rates
+  - `useDateTime` → displays current date and time
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- **React.js** (Functional components + Hooks)
+- **TailwindCSS** for styling
+- **ExchangeRate API** for currency data
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+
+
